@@ -1,1 +1,1 @@
-[Download](Download)
+[Setup](Setup)
