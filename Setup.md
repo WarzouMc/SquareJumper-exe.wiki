@@ -12,7 +12,7 @@ Step 5 : Launch `SquareJumper.jar`
 
 # Français :
 
-Étape 1 : Télécharger [.exe](https://github.com/WarzouMc/SquareJumper-exe/archive/master.zip)
+Étape 1 : Téléchargez [.exe](https://github.com/WarzouMc/SquareJumper-exe/archive/master.zip)
 
 Étape 2 : Lancez `SquareJumper.exe`
 
