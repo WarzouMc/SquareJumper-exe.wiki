@@ -16,7 +16,7 @@ Step 5 : Launch `SquareJumper.jar`
 
 Étape 2 : Lancez `SquareJumper.exe`
 
-Étape 3 : Choisissez ou vous voulez installer ce jeu (par defaut : dans le chemin `Program Files`)
+Étape 3 : Choisissez où vous voulez installer ce jeu (par defaut : dans le chemin `Program Files`)
 
 Étape 4 : Cherchez `SquareJumper.jar` (vous pouvez créer un raccourci bureau)
 
