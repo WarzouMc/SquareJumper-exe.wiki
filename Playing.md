@@ -8,7 +8,7 @@ To win you need to jump on the differents blocks avoiding the obstacles.
 
 It's simple, you press `space` key for charge the jump bar (on the top of the frame).
 
-The more this bar becomes green, the higher you'll jump when you let go of `space` key.
+The more this bar becomes green, the higher you'll jump when you let go of the `space` key.
 
 
 # Français
